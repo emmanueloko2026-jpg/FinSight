@@ -1,0 +1,11 @@
+transaction_id,date,description,category,amount,Type
+1,2026-12-01,Paycheck,Salary,450.00,Income
+2,2026-12-02,Groceries,Food,45.50,Expenses
+3,2026-12-03,Gas Station,Transportation,35.00,Expenses
+4,2026-12-04,Extra Money,Monthly Bonus,25.00,Income
+5,2026-12-05,Birthday,Birthday Gifts,50.00,Expenses
+6,2026-12-06,SkyDiving,Fun,15.00,Expenses
+7,2026-12-07,Surfing,Fun,15.00,Expenses
+8,2026-12-08,House Items,Online,30.00,Expenses
+9,2026-12-09,Skincare,Personal Care,40.00,Expenses
+10,2026-12-10,Bills,Monthly Expenses,194.50,Expenses
